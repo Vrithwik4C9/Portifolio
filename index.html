@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vallabhaneni Rithwik, Aspiring Front-End Developer">
+    <title>Vallabhaneni Rithwik | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for simple icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Simple Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Rithwik.dev</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Centered Simple Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Hello, I'm Vallabhaneni Rithwik</h1>
+                    <h2>Aspiring Front-End Developer</h2>
+                    <p>I am an ECE student who loves building clean and simple websites using HTML, CSS, and JavaScript.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="assets/resume/Rithwik_Vallabhaneni_Resume.pdf" download="Rithwik_Vallabhaneni_Resume.pdf" target="_blank" class="btn btn-outline"><i class="fas fa-file-pdf"></i> View Resume</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                    <div class="social-icons hero-social">
+                        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/images/profile.png" alt="Vallabhaneni Rithwik" class="profile-pic" onerror="this.src='https://via.placeholder.com/250/cccccc/ffffff?text=Profile'">
+                </div>
+            </div>
+        </section>
+
+        <!-- Standard About Section -->
+        <section id="about" class="about section bg-light">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-container">
+                    <div class="about-text">
+                        <p>I am currently a B.Tech student in Electronics and Communication Engineering at Ramachandra College of Engineering, Eluru. I have a strong interest in web development and embedded systems.</p>
+                        <p>As a fresher, I am eager to apply what I have learned through academic projects, certifications, and hands-on coding to build user-friendly websites.</p>
+                    </div>
+                    <div class="about-info">
+                        <ul>
+                            <li><strong>Email:</strong> vrithwik04@gmail.com</li>
+                            <li><strong>Phone:</strong> +91 9121874799</li>
+                            <li><strong>Location:</strong> Eluru, Andhra Pradesh, India</li>
+                            <li><strong>Degree:</strong> B.Tech (ECE)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simple Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <!-- Web Technologies -->
+                    <div class="skill-card">
+                        <i class="fas fa-laptop-code skill-icon"></i>
+                        <h3>Web Technologies</h3>
+                        <ul class="skill-list">
+                            <li><i class="fab fa-html5"></i> HTML5</li>
+                            <li><i class="fab fa-css3-alt"></i> CSS3</li>
+                            <li><i class="fab fa-js"></i> JavaScript</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Programming Languages -->
+                    <div class="skill-card">
+                        <i class="fas fa-terminal skill-icon"></i>
+                        <h3>Programming Languages</h3>
+                        <ul class="skill-list">
+                            <li><i class="fab fa-python"></i> Python</li>
+                            <li><i class="fas fa-code"></i> C Programming</li>
+                            <li><i class="fas fa-microprocessor"></i> TASM</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Hardware -->
+                    <div class="skill-card">
+                        <i class="fas fa-tools skill-icon"></i>
+                        <h3>Tools & Hardware</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-microchip"></i> Arduino</li>
+                            <li><i class="fas fa-wave-square"></i> MATLAB</li>
+                            <li><i class="fab fa-git-alt"></i> Git & GitHub</li>
+                        </ul>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-card">
+                        <i class="fas fa-users skill-icon"></i>
+                        <h3>Soft Skills</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-check"></i> Problem Solving</li>
+                            <li><i class="fas fa-check"></i> Quick Learner</li>
+                            <li><i class="fas fa-check"></i> Communication</li>
+                            <li><i class="fas fa-check"></i> Teamwork</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Standard Projects Section -->
+        <section id="projects" class="projects section bg-light">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>Smart Attendance System</h3>
+                            <p class="tech-used">Technologies: Arduino, RFID</p>
+                            <p>Developed an Arduino-based attendance system using RFID to automate tracking and reduce manual work for classrooms.</p>
+                            <a href="#" class="btn btn-sm btn-outline">View on GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>Smart Indoor Navigation</h3>
+                            <p class="tech-used">Technologies: HTML, CSS, JavaScript</p>
+                            <p>Created a web-based navigation system to help users locate specific classrooms and departments using a search interface.</p>
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Standard Education & Certifications -->
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section-title">Education & Certifications</h2>
+                
+                <div class="resume-item">
+                    <h3>B.Tech in Electronics & Communication</h3>
+                    <h4>Ramachandra College of Engineering | 2023 - 2027</h4>
+                    <p>Currently pursuing my undergraduate degree in Eluru. Participating in hackathons and building academic projects.</p>
+                </div>
+                
+                <div class="resume-item">
+                    <h3>VLSI Design Engineer Intern</h3>
+                    <h4>Skill ExcelR | May 2025 - Jun 2025</h4>
+                    <p>Learned semiconductor device concepts, CMOS technology, and digital circuit design fundamentals.</p>
+                </div>
+
+                <h3 class="subsection-title">Certifications</h3>
+                <div class="cert-grid">
+                    <div class="cert-card hidden-scroll">
+                        <i class="fab fa-html5 cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>HTML</h4>
+                            <p>Simplilearn</p>
+                            <a href="assets/certifications/INTRODUCTION TO HTML.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fab fa-css3-alt cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>CSS</h4>
+                            <p>Simplilearn</p>
+                            <a href="assets/certifications/INTRODUCTION TO CSS.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fab fa-js cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>JavaScript for Beginners</h4>
+                            <p>Simplilearn</p>
+                            <a href="assets/certifications/JAVASCRIPIT FOR BEGINEERS.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fas fa-laptop-code cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>Introduction to Front End</h4>
+                            <p>Simplilearn</p>
+                            <a href="assets/certifications/introduction to front end.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fab fa-python cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>Python Essentials 1</h4>
+                            <p>Cisco Networking Academy</p>
+                            <a href="assets/certifications/Python_Essentials_1.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fab fa-python cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>Python Essentials 2</h4>
+                            <p>Cisco Networking Academy</p>
+                            <a href="assets/certifications/Python_Essentials_2.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fas fa-network-wired cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>Introduction to IoT</h4>
+                            <p>NPTEL</p>
+                            <a href="assets/certifications/Introduction to Internet of Things.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                    <div class="cert-card hidden-scroll">
+                        <i class="fas fa-code cert-icon"></i>
+                        <div class="cert-info">
+                            <h4>Programming in C</h4>
+                            <p>Coursera</p>
+                            <a href="assets/certifications/C For Everyone-fundamentals Programming.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Workshops Section -->
+        <section id="achievements" class="achievements section bg-light">
+            <div class="container">
+                <h2 class="section-title">Achievements & Workshops</h2>
+                
+                <h3 class="subsection-title">Achievements</h3>
+                <div class="resume-item">
+                    <h3>Hackathons & Competitions</h3>
+                    <p>Actively participated in various coding hackathons and technical competitions, applying problem-solving skills to real-world scenarios.</p>
+                </div>
+                <div class="resume-item">
+                    <h3>Academic Projects</h3>
+                    <p>Successfully built and demonstrated real-world academic projects including Smart Attendance and Indoor Navigation systems.</p>
+                </div>
+
+                <h3 class="subsection-title">Workshops</h3>
+                <div class="resume-item">
+                    <h3>MATLAB in AI</h3>
+                    <p>Attended a hands-on technical workshop exploring the applications of MATLAB in Artificial Intelligence and Machine Learning.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simple Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="contact-grid">
+                    <div class="contact-details">
+                        <p>If you'd like to get in touch for projects or opportunities, feel free to reach out!</p>
+                        <p><i class="fas fa-envelope"></i> vrithwik04@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +91 9121874799</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Eluru, Andhra Pradesh, India</p>
+                        <div class="social-icons" style="margin-top: 20px; justify-content: flex-start;">
+                            <a href="https://linkedin.com/" target="_blank" style="color: var(--primary-color);"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            <a href="https://github.com/" target="_blank" style="color: #333; font-size: 1.5rem; margin-left: 15px;"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="simple-contact-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Basic Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-icons">
+                <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <p>&copy; 2026 Vallabhaneni Rithwik. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Minimal JS for Mobile Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('nav-links');
+
+            hamburger.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+            });
+            
+            // Handle form submit mockup
+            const form = document.getElementById('simple-contact-form');
+            if(form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Message sent successfully!');
+                    form.reset();
+                });
+            }
+
+            // Scroll Animation Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.classList.add('show-scroll');
+                        // Optional: unobserve if you only want the animation to happen once
+                        // observer.unobserve(entry.target); 
+                    }
+                });
+            }, {
+                threshold: 0.15
+            });
+            
+            // Target elements to animate
+            const animateElements = document.querySelectorAll('.hero-content, .section-title, .about-container, .skill-card, .project-card, .resume-item, .cert-card, .contact-grid');
+            
+            animateElements.forEach(el => {
+                el.classList.add('hidden-scroll');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
